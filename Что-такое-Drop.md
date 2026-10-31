@@ -1,1 +1,9 @@
-Welcome to the Drop- wiki!
+##Welcome to the Drop- wiki!
+
+Drop- это программа для передачи файлов между компьютерами по локальной сети
+
+она поддерживается:
+от win 7 до win 11
+
+скоро поддержка :
+linux , android
